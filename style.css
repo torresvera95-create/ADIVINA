@@ -1,0 +1,69 @@
+body{
+    background-color: #121827;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+}
+#secreto {
+    background-color: #222D43;
+    width: 120px;
+    height: 120px;
+    border-radius: 20px;
+    font-size: 64px;
+    font-weight: bold;
+    color: #A78BFA;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#numero {
+    display: block;
+    width: 320px;
+    height: 56px;
+    box-sizing: border-box;
+    background-color: #222D43;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    padding: 0 15px;
+    margin: 20px auto 16px;
+}
+#adivinar {
+    width: 320px;
+    height: 56px;
+    background-color: #7C3AED;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#reiniciar {
+    width: 320px;
+    height: 48px;
+    background-color: #222D43;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#intentos {
+    color: #94A3B8;
+    font-size: 16px;
+    margin: 24px 0;
+}
+#mensaje {
+    color: #A78BFA;
+    font-size: 18px;
+}
+#adivinar:hover {
+    background-color: #6D28D9;
+}
+#reiniciar:hover {
+    background-color: #334155;
+}
